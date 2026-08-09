@@ -1,470 +1,393 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TottBuilt LLC | General Contracting, Remodeling & Handyman Services</title>
-
-  <meta name="description" content="TottBuilt LLC provides general contracting, remodeling, renovations, and handyman services. Call today to discuss your project and request an estimate.">
-
+  <meta name="description" content="TottBuilt LLC provides general contracting, remodeling, handyman services, basements, painting, roofing, flooring, trim, doors, windows, siding, fences, sheds, demolition, junk disposal and custom projects.">
+  <meta name="theme-color" content="#14244f">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+    :root{
+      --navy:#14244f;
+      --navy-2:#0f1c3f;
+      --orange:#e47021;
+      --orange-dark:#c95d12;
+      --ink:#17202a;
+      --muted:#626b75;
+      --paper:#ffffff;
+      --soft:#f5f6f8;
+      --line:#e4e7ec;
+      --shadow:0 18px 45px rgba(20,36,79,.10);
+      --radius:16px;
     }
 
-    html {
-      scroll-behavior: smooth;
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    img{display:block;max-width:100%}
+    a{color:inherit}
+    .wrap{width:min(1180px,92%);margin:0 auto}
+    .eyebrow{font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:var(--orange)}
+    .section{padding:88px 0}
+    .section.alt{background:var(--soft)}
+    .section-head{max-width:760px;margin-bottom:42px}
+    .section-head.center{text-align:center;margin-left:auto;margin-right:auto}
+    h1,h2,h3{line-height:1.12;margin:0 0 16px;color:var(--navy)}
+    h1{font-size:clamp(2.8rem,6vw,5.3rem);letter-spacing:-.045em}
+    h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.03em}
+    h3{font-size:1.28rem}
+    p{margin:0 0 16px}
+    .lead{font-size:1.14rem;color:var(--muted)}
+
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand img{width:178px;height:auto}
+    nav{display:flex;align-items:center;gap:25px;font-weight:700;font-size:.94rem}
+    nav a{text-decoration:none}
+    nav a:hover{color:var(--orange)}
+    .nav-call{background:var(--orange);color:#fff;padding:12px 17px;border-radius:10px;text-decoration:none;box-shadow:0 8px 22px rgba(228,112,33,.22)}
+    .nav-call:hover{background:var(--orange-dark);color:#fff}
+
+    .hero{min-height:700px;display:flex;align-items:center;position:relative;color:white;background:
+      linear-gradient(90deg,rgba(9,18,42,.90) 0%,rgba(9,18,42,.78) 48%,rgba(9,18,42,.35) 100%),
+      url('IMG_5431.jpg') center/cover no-repeat}
+    .hero-content{max-width:760px;padding:95px 0}
+    .hero h1{color:#fff}
+    .hero .eyebrow{color:#ff9850}
+    .hero p{font-size:1.2rem;color:#eef2f8;max-width:700px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;padding:15px 22px;text-decoration:none;font-weight:800;border:2px solid transparent;transition:.18s ease}
+    .btn.primary{background:var(--orange);color:#fff}
+    .btn.primary:hover{background:var(--orange-dark);transform:translateY(-1px)}
+    .btn.ghost{border-color:rgba(255,255,255,.85);color:#fff;background:rgba(255,255,255,.06)}
+    .btn.ghost:hover{background:#fff;color:var(--navy)}
+    .hero-points{display:flex;flex-wrap:wrap;gap:18px 28px;margin-top:35px;font-weight:700;font-size:.95rem;color:#fff}
+    .hero-points span::before{content:"✓";color:#ff9850;margin-right:8px}
+
+    .trustbar{background:#fff;border-bottom:1px solid var(--line)}
+    .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+    .trust-item{padding:25px 28px;text-align:center;border-right:1px solid var(--line);font-weight:800;color:var(--navy)}
+    .trust-item:last-child{border-right:0}
+    .trust-item small{display:block;color:var(--muted);font-weight:600;margin-top:4px}
+
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:27px;box-shadow:0 8px 26px rgba(20,36,79,.05);position:relative;overflow:hidden}
+    .service-card::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--orange)}
+    .service-card p{color:var(--muted);margin-bottom:0}
+    .service-card ul{padding-left:20px;margin:12px 0 0;color:var(--muted)}
+
+    .history-layout{display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:start}
+    .history-copy p{color:#4f5965}
+    .history-copy strong{color:var(--navy)}
+    .timeline{border-left:3px solid var(--orange);padding-left:27px;margin-top:8px}
+    .moment{position:relative;padding:0 0 30px}
+    .moment:last-child{padding-bottom:0}
+    .moment::before{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:var(--orange);left:-35px;top:5px;box-shadow:0 0 0 5px #fff}
+    .moment .date{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:900;color:var(--orange);margin-bottom:5px}
+    .moment h3{margin-bottom:8px}
+    .moment p{font-size:.95rem;color:var(--muted);margin:0}
+    .heritage-card{background:var(--navy);color:#fff;border-radius:var(--radius);padding:34px;box-shadow:var(--shadow);position:sticky;top:110px}
+    .heritage-card h3{color:#fff;font-size:1.8rem}
+    .heritage-card p{color:#dce3f0}
+    .heritage-card .stat{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+    .heritage-card .stat div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:18px;border-radius:12px}
+    .heritage-card strong{font-size:1.8rem;display:block;color:#fff}
+    .heritage-card span{font-size:.85rem;color:#cbd4e3}
+
+    .before-after{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:55px}
+    .project-block{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .project-block .caption{padding:22px 24px}
+    .project-block .caption p{color:var(--muted);margin:0}
+    .pair{display:grid;grid-template-columns:1fr 1fr}
+    .pair figure{margin:0;position:relative;min-height:360px;background:#ddd}
+    .pair img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+    .label{position:absolute;left:14px;top:14px;background:rgba(20,36,79,.92);color:#fff;font-size:.75rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:7px;z-index:2}
+    .label.after{background:rgba(228,112,33,.95)}
+
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .gallery figure{margin:0;position:relative;overflow:hidden;border-radius:12px;background:#ddd;aspect-ratio:4/3;cursor:pointer}
+    .gallery figure.tall{grid-row:span 2;aspect-ratio:auto;min-height:520px}
+    .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+    .gallery figure:hover img{transform:scale(1.035)}
+    .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:35px 14px 12px;background:linear-gradient(transparent,rgba(7,15,34,.86));color:#fff;font-weight:700;font-size:.9rem}
+
+    .cta{background:var(--navy);color:#fff}
+    .cta-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:40px}
+    .cta h2{color:#fff}
+    .cta p{color:#d9e0ec;font-size:1.08rem}
+    .cta-box{background:#fff;color:var(--ink);border-radius:var(--radius);padding:30px;text-align:center}
+    .cta-box .phone{display:block;font-size:clamp(1.7rem,4vw,2.4rem);font-weight:900;color:var(--navy);text-decoration:none;margin:8px 0 4px}
+    .cta-box .phone:hover{color:var(--orange)}
+    .cta-box small{color:var(--muted)}
+
+    footer{background:#0b1328;color:#9facc0;padding:34px 0}
+    .footer-grid{display:flex;justify-content:space-between;align-items:center;gap:24px}
+    footer img{width:135px;filter:brightness(1.12)}
+    footer a{color:#fff;text-decoration:none}
+
+    .mobile-call{display:none}
+    .lightbox{display:none;position:fixed;z-index:1000;inset:0;background:rgba(0,0,0,.92);padding:35px;align-items:center;justify-content:center}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:min(1200px,96vw);max-height:88vh;object-fit:contain}
+    .lightbox button{position:absolute;right:20px;top:16px;border:0;background:transparent;color:#fff;font-size:2.2rem;cursor:pointer}
+
+    @media(max-width:900px){
+      nav a:not(.nav-call){display:none}
+      .hero{min-height:620px;background-position:62% center}
+      .trust-grid{grid-template-columns:1fr}
+      .trust-item{border-right:0;border-bottom:1px solid var(--line)}
+      .trust-item:last-child{border-bottom:0}
+      .service-grid{grid-template-columns:1fr 1fr}
+      .history-layout,.cta-grid{grid-template-columns:1fr}
+      .heritage-card{position:static}
+      .before-after{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .gallery figure.tall{grid-row:auto;min-height:0;aspect-ratio:4/3}
     }
 
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f5f5f5;
-      color: #222;
-      line-height: 1.6;
-    }
-
-    header {
-      background: #151515;
-      color: white;
-      padding: 18px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    .logo {
-      font-size: 26px;
-      font-weight: bold;
-      letter-spacing: 1px;
-    }
-
-    .logo span {
-      color: #f28c28;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 24px;
-      font-size: 15px;
-    }
-
-    nav a:hover {
-      color: #f28c28;
-    }
-
-    .hero {
-      min-height: 620px;
-      display: flex;
-      align-items: center;
-      padding: 80px 8%;
-      background:
-        linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.62)),
-        url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85')
-        center/cover no-repeat;
-      color: white;
-    }
-
-    .hero-content {
-      max-width: 760px;
-    }
-
-    .hero-tag {
-      color: #f28c28;
-      font-weight: bold;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      margin-bottom: 14px;
-    }
-
-    .hero h1 {
-      font-size: clamp(42px, 6vw, 72px);
-      line-height: 1.05;
-      margin-bottom: 22px;
-    }
-
-    .hero p {
-      font-size: 21px;
-      max-width: 650px;
-      margin-bottom: 32px;
-      color: #eeeeee;
-    }
-
-    .button {
-      display: inline-block;
-      background: #f28c28;
-      color: #111;
-      text-decoration: none;
-      font-weight: bold;
-      padding: 16px 28px;
-      border-radius: 5px;
-      margin-right: 12px;
-      margin-bottom: 12px;
-    }
-
-    .button:hover {
-      background: #ff9e3d;
-    }
-
-    .button.secondary {
-      background: transparent;
-      color: white;
-      border: 2px solid white;
-    }
-
-    .section {
-      padding: 85px 8%;
-    }
-
-    .section-title {
-      text-align: center;
-      margin-bottom: 50px;
-    }
-
-    .section-title h2 {
-      font-size: 38px;
-      margin-bottom: 10px;
-    }
-
-    .section-title p {
-      color: #666;
-      max-width: 700px;
-      margin: auto;
-    }
-
-    .services {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 24px;
-    }
-
-    .service-card {
-      background: white;
-      padding: 34px;
-      border-radius: 8px;
-      box-shadow: 0 5px 20px rgba(0,0,0,.08);
-      border-top: 5px solid #f28c28;
-    }
-
-    .service-card h3 {
-      margin-bottom: 14px;
-      font-size: 24px;
-    }
-
-    .about {
-      background: #1d1d1d;
-      color: white;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-      align-items: center;
-    }
-
-    .about h2 {
-      font-size: 40px;
-      margin-bottom: 20px;
-    }
-
-    .about p {
-      color: #dddddd;
-      margin-bottom: 16px;
-    }
-
-    .about-box {
-      background: #292929;
-      padding: 35px;
-      border-left: 5px solid #f28c28;
-    }
-
-    .about-box h3 {
-      margin-bottom: 15px;
-      color: #f28c28;
-    }
-
-    .cta {
-      text-align: center;
-      background: #f28c28;
-      padding: 70px 8%;
-    }
-
-    .cta h2 {
-      font-size: 40px;
-      margin-bottom: 12px;
-    }
-
-    .cta p {
-      font-size: 19px;
-      margin-bottom: 25px;
-    }
-
-    .cta .button {
-      background: #111;
-      color: white;
-    }
-
-    .contact {
-      background: white;
-      text-align: center;
-    }
-
-    .contact-info {
-      font-size: 20px;
-      margin-top: 20px;
-    }
-
-    .contact-info a {
-      color: #d46f0a;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    footer {
-      background: #111;
-      color: #aaa;
-      text-align: center;
-      padding: 30px 8%;
-    }
-
-    .mobile-call {
-      display: none;
-    }
-
-    @media (max-width: 800px) {
-      header {
-        padding: 16px 5%;
-      }
-
-      nav {
-        margin-top: 10px;
-        width: 100%;
-      }
-
-      nav a {
-        margin-left: 0;
-        margin-right: 15px;
-      }
-
-      .hero {
-        padding: 70px 6%;
-        min-height: 560px;
-      }
-
-      .hero h1 {
-        font-size: 45px;
-      }
-
-      .hero p {
-        font-size: 18px;
-      }
-
-      .section {
-        padding: 65px 6%;
-      }
-
-      .about {
-        grid-template-columns: 1fr;
-      }
-
-      .mobile-call {
-        display: block;
-        position: fixed;
-        left: 12px;
-        right: 12px;
-        bottom: 12px;
-        background: #f28c28;
-        color: #111;
-        text-align: center;
-        padding: 16px;
-        font-weight: bold;
-        text-decoration: none;
-        border-radius: 6px;
-        z-index: 999;
-        box-shadow: 0 4px 20px rgba(0,0,0,.25);
-      }
+    @media(max-width:620px){
+      .section{padding:68px 0}
+      .nav{height:72px}
+      .brand img{width:150px}
+      .nav-call{display:none}
+      .hero{min-height:650px;background-position:67% center}
+      .hero-content{padding:80px 0}
+      .hero p{font-size:1.05rem}
+      .service-grid{grid-template-columns:1fr}
+      .pair{grid-template-columns:1fr}
+      .pair figure{min-height:310px}
+      .gallery{grid-template-columns:1fr 1fr;gap:8px}
+      .footer-grid{flex-direction:column;text-align:center;padding-bottom:66px}
+      .mobile-call{display:flex;position:fixed;z-index:100;left:12px;right:12px;bottom:12px;background:var(--orange);color:#fff;text-decoration:none;justify-content:center;align-items:center;font-weight:900;padding:15px 18px;border-radius:12px;box-shadow:0 10px 35px rgba(0,0,0,.30)}
     }
   </style>
 </head>
-
 <body>
-
 <header>
-  <div class="logo">Tott<span>Built</span> LLC</div>
-
-  <nav>
-    <a href="#services">Services</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="TottBuilt LLC home"><img src="tottbuilt-logo.png" alt="TottBuilt LLC"></a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#history">Our Story</a>
+      <a href="#work">Our Work</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-call" href="tel:2487627588">Call (248) 762-7588</a>
+    </nav>
+  </div>
 </header>
 
-
-<section class="hero">
-  <div class="hero-content">
-
-    <div class="hero-tag">
-      General Contracting • Remodeling • Handyman Services
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-content">
+        <div class="eyebrow">General Contracting • Remodeling • Handyman Services</div>
+        <h1>Quality Work.<br>Built Right.</h1>
+        <p>From full-room renovations to the smaller jobs that still need to be done correctly, TottBuilt LLC brings practical experience, versatility and attention to detail to every project.</p>
+        <div class="actions">
+          <a class="btn primary" href="tel:2487627588">Call for an Estimate</a>
+          <a class="btn ghost" href="#work">See Our Work</a>
+        </div>
+        <div class="hero-points">
+          <span>Residential Experience</span>
+          <span>Industrial & Agricultural Experience</span>
+          <span>Large & Small Projects</span>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <h1>Quality Work. Built Right.</h1>
-
-    <p>
-      TottBuilt LLC provides dependable general contracting, remodeling,
-      renovation, and handyman services for homeowners who want their
-      projects completed professionally and correctly.
-    </p>
-
-    <a class="button" href="tel:2487627588">
-      Call for an Estimate
-    </a>
-
-    <a class="button secondary" href="#services">
-      View Services
-    </a>
-
-  </div>
-</section>
-
-
-<section class="section" id="services">
-
-  <div class="section-title">
-    <h2>Our Services</h2>
-
-    <p>
-      From smaller repairs to larger renovation projects, TottBuilt LLC
-      provides practical solutions for improving and maintaining your home.
-    </p>
-  </div>
-
-  <div class="services">
-
-    <div class="service-card">
-      <h3>General Contracting</h3>
-
-      <p>
-        Professional coordination and completion of residential construction
-        and improvement projects from planning through completion.
-      </p>
+  <section class="trustbar" aria-label="Experience highlights">
+    <div class="wrap trust-grid">
+      <div class="trust-item">7 Years Residential Experience<small>Remodeling, repairs & home improvement</small></div>
+      <div class="trust-item">3 Years Industrial & Agricultural<small>Commercial-scale and specialty project experience</small></div>
+      <div class="trust-item">A Family Building Tradition<small>Roots dating back to the early 1980s</small></div>
     </div>
+  </section>
 
-    <div class="service-card">
-      <h3>Remodeling & Renovations</h3>
-
-      <p>
-        Upgrade outdated or underused spaces with renovations designed around
-        your home, your needs, and your budget.
-      </p>
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head center">
+        <div class="eyebrow">What We Do</div>
+        <h2>One Call for a Wide Range of Projects</h2>
+        <p class="lead">TottBuilt LLC is set up to handle both substantial improvement projects and the everyday jobs that many larger contractors pass over.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <h3>General Contracting & Remodeling</h3>
+          <p>Residential improvements, renovations and project coordination from tear-out through finish work.</p>
+          <ul><li>Remodeling & renovations</li><li>Basements</li><li>Demolition</li></ul>
+        </article>
+        <article class="service-card">
+          <h3>Interior Finishes</h3>
+          <p>Finish work that changes how a room looks, feels and functions.</p>
+          <ul><li>Painting</li><li>Flooring</li><li>Trim & finish carpentry</li><li>Doors</li></ul>
+        </article>
+        <article class="service-card">
+          <h3>Exterior Improvements</h3>
+          <p>Repair and improvement work designed to protect and improve your property.</p>
+          <ul><li>Roofing</li><li>Siding</li><li>Windows</li><li>Fences</li></ul>
+        </article>
+        <article class="service-card">
+          <h3>Repairs & Handyman Services</h3>
+          <p>For the smaller repairs, installations and punch-list items that still deserve professional attention.</p>
+          <ul><li>Home repairs</li><li>Installations</li><li>Maintenance</li><li>Insulation</li></ul>
+        </article>
+        <article class="service-card">
+          <h3>Custom Builds</h3>
+          <p>Practical custom construction for homes, properties, farms and outdoor use.</p>
+          <ul><li>Sheds</li><li>Deer blinds</li><li>Crate building</li><li>Specialty projects</li></ul>
+        </article>
+        <article class="service-card">
+          <h3>Demolition & Cleanup</h3>
+          <p>Removal and cleanup when a project needs to start with a clean slate.</p>
+          <ul><li>Interior demolition</li><li>Light demolition</li><li>Junk disposal</li><li>Job-site cleanup</li></ul>
+        </article>
+      </div>
     </div>
+  </section>
 
-    <div class="service-card">
-      <h3>Handyman Services</h3>
+  <section class="section alt" id="history">
+    <div class="wrap history-layout">
+      <div class="history-copy">
+        <div class="section-head">
+          <div class="eyebrow">Our Story</div>
+          <h2>A Family Tradition, Carried Forward</h2>
+        </div>
+        <p>The story behind TottBuilt LLC reaches back more than four decades. In the <strong>early 1980s</strong>, the family construction business began in Michigan as <strong>Tottingham and Son's</strong>. The company was built around hands-on craftsmanship, attention to detail, honest communication and the belief that a customer's home should be treated with the same care you would give your own.</p>
+        <p>In the <strong>late 1990s</strong>, the business transitioned into <strong>Tottingham Builders LLC</strong>. The name changed, but the principles behind the work did not. Over the years, that family background covered a broad range of residential construction and remodeling work and created the standard that the next generation grew up around.</p>
+        <p><strong>TottBuilt LLC carries that tradition into a new generation.</strong> With 7 years of residential construction experience along with 3 years of industrial and agricultural experience, TottBuilt brings a wider range of hands-on knowledge to remodeling, repairs, finish work, demolition, custom builds and general contracting.</p>
+        <p>That mix of experience is also why TottBuilt is comfortable taking on work at different scales. A finished basement, a new fence, door or window work, a custom deer blind, demolition and cleanup, or a list of repairs around the house all deserve the same thing: solid workmanship, clear communication and a finished result we are comfortable putting the TottBuilt name on.</p>
 
-      <p>
-        Repairs, installations, maintenance, and smaller home improvement
-        projects that need to be handled correctly.
-      </p>
+        <div class="timeline" aria-label="Family construction history">
+          <div class="moment">
+            <div class="date">Early 1980s</div>
+            <h3>Tottingham and Son's</h3>
+            <p>The family construction story begins in Michigan.</p>
+          </div>
+          <div class="moment">
+            <div class="date">Late 1990s</div>
+            <h3>Tottingham Builders LLC</h3>
+            <p>The family business moves into its next chapter while carrying forward the same workmanship and values.</p>
+          </div>
+          <div class="moment">
+            <div class="date">Next Generation</div>
+            <h3>TottBuilt LLC</h3>
+            <p>A new company continues the family tradition with residential, industrial and agricultural experience.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="heritage-card">
+        <div class="eyebrow">Experience That Shows</div>
+        <h3>Built from more than one kind of jobsite.</h3>
+        <p>Residential work develops the finish detail homeowners notice. Industrial and agricultural work adds experience with scale, durability, problem-solving and specialty construction. TottBuilt brings both perspectives to the job.</p>
+        <div class="stat">
+          <div><strong>7</strong><span>Years residential experience</span></div>
+          <div><strong>3</strong><span>Years industrial & agricultural experience</span></div>
+        </div>
+      </aside>
     </div>
+  </section>
 
-  </div>
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section-head center">
+        <div class="eyebrow">Selected Work</div>
+        <h2>Real Projects. Real Experience.</h2>
+        <p class="lead">A look at residential transformations, custom work and industrial-scale projects.</p>
+      </div>
 
-</section>
+      <div class="before-after">
+        <article class="project-block">
+          <div class="pair">
+            <figure><span class="label">Before</span><img src="IMG_4808.jpg" alt="Mudroom alcove before custom built-in installation"></figure>
+            <figure><span class="label after">After</span><img src="IMG_4816.jpg" alt="Completed custom mudroom bench, hooks and storage"></figure>
+          </div>
+          <div class="caption"><h3>Custom Mudroom Built-In</h3><p>A blank alcove transformed into organized seating, coat storage and cubbies.</p></div>
+        </article>
 
+        <article class="project-block">
+          <div class="pair">
+            <figure><span class="label">Before</span><img src="IMG_3046.jpg" alt="Unfinished basement before renovation"></figure>
+            <figure><span class="label after">After</span><img src="IMG_5431.jpg" alt="Finished basement after renovation"></figure>
+          </div>
+          <div class="caption"><h3>Basement Renovation</h3><p>Framing, insulation, lighting, wall finishes and flooring turned an unfinished lower level into usable living space.</p></div>
+        </article>
+      </div>
 
-<section class="section about" id="about">
+      <div class="gallery" aria-label="Project photo gallery">
+        <figure><img src="IMG_5109.jpg" loading="lazy" alt="Basement wall framing and insulation"><figcaption>Basement framing & insulation</figcaption></figure>
+        <figure><img src="IMG_5192.jpg" loading="lazy" alt="Basement framing with newly installed windows"><figcaption>Basement renovation in progress</figcaption></figure>
+        <figure><img src="IMG_5386.jpg" loading="lazy" alt="Finished basement room with flooring and recessed lights"><figcaption>Finished basement room</figcaption></figure>
+        <figure><img src="IMG_5432.jpg" loading="lazy" alt="Finished basement laundry and stair area"><figcaption>Finished lower-level space</figcaption></figure>
 
-  <div>
+        <figure class="tall"><img src="IMG_3888.jpg" loading="lazy" alt="Custom elevated deer blind"><figcaption>Custom deer blind</figcaption></figure>
+        <figure><img src="IMG_5183.jpg" loading="lazy" alt="Window installation in masonry wall during renovation"><figcaption>Window installation & demolition</figcaption></figure>
+        <figure><img src="IMG_4415.jpg" loading="lazy" alt="Commercial privacy fence installation"><figcaption>Commercial fencing</figcaption></figure>
+        <figure><img src="IMG_4342.jpg" loading="lazy" alt="Custom wood shipping crates loaded on flatbed trailer"><figcaption>Custom crate building</figcaption></figure>
 
-    <h2>Built Around Quality Workmanship</h2>
+        <figure><img src="IMG_4556.jpg" loading="lazy" alt="Industrial renovation inside large metal enclosure"><figcaption>Industrial renovation work</figcaption></figure>
+        <figure><img src="IMG_4955.jpg" loading="lazy" alt="Industrial wall framing"><figcaption>Industrial wall framing</figcaption></figure>
+        <figure><img src="IMG_4491.jpg" loading="lazy" alt="Commercial double door installation with panic hardware"><figcaption>Commercial door installation</figcaption></figure>
+        <figure><img src="IMG_4495.jpg" loading="lazy" alt="Commercial double doors with ventilation panels"><figcaption>Specialty door work</figcaption></figure>
+        <figure><img src="IMG_4506.jpg" loading="lazy" alt="Dark slat feature wall in commercial interior"><figcaption>Commercial interior finish work</figcaption></figure>
+      </div>
+    </div>
+  </section>
 
-    <p>
-      TottBuilt LLC is focused on providing reliable residential construction,
-      renovation, and repair services with attention to detail from start to finish.
-    </p>
-
-    <p>
-      Whether you need help completing repairs around your home or you're
-      preparing for a larger remodeling project, our goal is straightforward:
-      provide quality work and clear communication throughout the project.
-    </p>
-
-  </div>
-
-
-  <div class="about-box">
-
-    <h3>Need Work Done?</h3>
-
-    <p>
-      Tell us what you're looking to repair, renovate, or improve.
-      We'll discuss your project and determine the best next step.
-    </p>
-
-    <a class="button" href="tel:2487627588">
-      Call TottBuilt LLC
-    </a>
-
-  </div>
-
-</section>
-
-
-<section class="cta">
-
-  <h2>Have a Project in Mind?</h2>
-
-  <p>
-    Call TottBuilt LLC today to discuss your project and request an estimate.
-  </p>
-
-  <a class="button" href="tel:2487627588">
-    Call (248) 762-7588
-  </a>
-
-</section>
-
-
-<section class="section contact" id="contact">
-
-  <div class="section-title">
-
-    <h2>Contact TottBuilt LLC</h2>
-
-    <p>
-      Ready to get started? Give us a call to discuss your project.
-    </p>
-
-  </div>
-
-
-  <div class="contact-info">
-
-    <p>
-      Phone:
-      <a href="tel:2487627588">
-        (248) 762-7588
-      </a>
-    </p>
-
-    <p>Serving Eastern North Carolina</p>
-
-  </div>
-
-</section>
-
+  <section class="section cta" id="contact">
+    <div class="wrap cta-grid">
+      <div>
+        <div class="eyebrow">Have a Project in Mind?</div>
+        <h2>Tell us what needs to be built, repaired, remodeled or removed.</h2>
+        <p>Whether it is a larger renovation or a smaller job you have been putting off, call TottBuilt LLC to talk through the project and the next step.</p>
+      </div>
+      <div class="cta-box">
+        <div class="eyebrow">Call TottBuilt LLC</div>
+        <a class="phone" href="tel:2487627588">(248) 762-7588</a>
+        <small>Tap the number to call from a mobile device.</small>
+        <div class="actions" style="justify-content:center;margin-top:18px">
+          <a class="btn primary" href="tel:2487627588">Call for an Estimate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
 <footer>
-  <p>© 2026 TottBuilt LLC. All Rights Reserved.</p>
+  <div class="wrap footer-grid">
+    <img src="tottbuilt-logo.png" alt="TottBuilt LLC">
+    <div>© 2026 TottBuilt LLC. All rights reserved.</div>
+    <a href="tel:2487627588">(248) 762-7588</a>
+  </div>
 </footer>
 
+<a class="mobile-call" href="tel:2487627588">Call TottBuilt LLC • (248) 762-7588</a>
 
-<a class="mobile-call" href="tel:2487627588">
-  Call TottBuilt LLC • (248) 762-7588
-</a>
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button type="button" aria-label="Close image">×</button>
+  <img src="" alt="Expanded project photo">
+</div>
 
-
+<script>
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = lightbox.querySelector('img');
+  document.querySelectorAll('.gallery figure').forEach(fig => {
+    fig.addEventListener('click', () => {
+      const img = fig.querySelector('img');
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add('open');
+      lightbox.setAttribute('aria-hidden','false');
+    });
+  });
+  const closeLightbox = () => {
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden','true');
+  };
+  lightbox.querySelector('button').addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', e => { if(e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') closeLightbox(); });
+</script>
 </body>
 </html>
