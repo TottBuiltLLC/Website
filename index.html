@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TottBuilt LLC | General Contracting, Remodeling & Handyman Services</title>
+
+  <meta name="description" content="TottBuilt LLC provides general contracting, remodeling, renovations, and handyman services. Call today to discuss your project and request an estimate.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #151515;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: #f28c28;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      color: #f28c28;
+    }
+
+    .hero {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      padding: 80px 8%;
+      background:
+        linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.62)),
+        url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85')
+        center/cover no-repeat;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 760px;
+    }
+
+    .hero-tag {
+      color: #f28c28;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      line-height: 1.05;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font-size: 21px;
+      max-width: 650px;
+      margin-bottom: 32px;
+      color: #eeeeee;
+    }
+
+    .button {
+      display: inline-block;
+      background: #f28c28;
+      color: #111;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 16px 28px;
+      border-radius: 5px;
+      margin-right: 12px;
+      margin-bottom: 12px;
+    }
+
+    .button:hover {
+      background: #ff9e3d;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: white;
+      border: 2px solid white;
+    }
+
+    .section {
+      padding: 85px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: #666;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: white;
+      padding: 34px;
+      border-radius: 8px;
+      box-shadow: 0 5px 20px rgba(0,0,0,.08);
+      border-top: 5px solid #f28c28;
+    }
+
+    .service-card h3 {
+      margin-bottom: 14px;
+      font-size: 24px;
+    }
+
+    .about {
+      background: #1d1d1d;
+      color: white;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      color: #dddddd;
+      margin-bottom: 16px;
+    }
+
+    .about-box {
+      background: #292929;
+      padding: 35px;
+      border-left: 5px solid #f28c28;
+    }
+
+    .about-box h3 {
+      margin-bottom: 15px;
+      color: #f28c28;
+    }
+
+    .cta {
+      text-align: center;
+      background: #f28c28;
+      padding: 70px 8%;
+    }
+
+    .cta h2 {
+      font-size: 40px;
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      font-size: 19px;
+      margin-bottom: 25px;
+    }
+
+    .cta .button {
+      background: #111;
+      color: white;
+    }
+
+    .contact {
+      background: white;
+      text-align: center;
+    }
+
+    .contact-info {
+      font-size: 20px;
+      margin-top: 20px;
+    }
+
+    .contact-info a {
+      color: #d46f0a;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 30px 8%;
+    }
+
+    .mobile-call {
+      display: none;
+    }
+
+    @media (max-width: 800px) {
+      header {
+        padding: 16px 5%;
+      }
+
+      nav {
+        margin-top: 10px;
+        width: 100%;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 15px;
+      }
+
+      .hero {
+        padding: 70px 6%;
+        min-height: 560px;
+      }
+
+      .hero h1 {
+        font-size: 45px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      .section {
+        padding: 65px 6%;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-call {
+        display: block;
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        background: #f28c28;
+        color: #111;
+        text-align: center;
+        padding: 16px;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 6px;
+        z-index: 999;
+        box-shadow: 0 4px 20px rgba(0,0,0,.25);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Tott<span>Built</span> LLC</div>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+
+<section class="hero">
+  <div class="hero-content">
+
+    <div class="hero-tag">
+      General Contracting • Remodeling • Handyman Services
+    </div>
+
+    <h1>Quality Work. Built Right.</h1>
+
+    <p>
+      TottBuilt LLC provides dependable general contracting, remodeling,
+      renovation, and handyman services for homeowners who want their
+      projects completed professionally and correctly.
+    </p>
+
+    <a class="button" href="tel:2487627588">
+      Call for an Estimate
+    </a>
+
+    <a class="button secondary" href="#services">
+      View Services
+    </a>
+
+  </div>
+</section>
+
+
+<section class="section" id="services">
+
+  <div class="section-title">
+    <h2>Our Services</h2>
+
+    <p>
+      From smaller repairs to larger renovation projects, TottBuilt LLC
+      provides practical solutions for improving and maintaining your home.
+    </p>
+  </div>
+
+  <div class="services">
+
+    <div class="service-card">
+      <h3>General Contracting</h3>
+
+      <p>
+        Professional coordination and completion of residential construction
+        and improvement projects from planning through completion.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <h3>Remodeling & Renovations</h3>
+
+      <p>
+        Upgrade outdated or underused spaces with renovations designed around
+        your home, your needs, and your budget.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <h3>Handyman Services</h3>
+
+      <p>
+        Repairs, installations, maintenance, and smaller home improvement
+        projects that need to be handled correctly.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="section about" id="about">
+
+  <div>
+
+    <h2>Built Around Quality Workmanship</h2>
+
+    <p>
+      TottBuilt LLC is focused on providing reliable residential construction,
+      renovation, and repair services with attention to detail from start to finish.
+    </p>
+
+    <p>
+      Whether you need help completing repairs around your home or you're
+      preparing for a larger remodeling project, our goal is straightforward:
+      provide quality work and clear communication throughout the project.
+    </p>
+
+  </div>
+
+
+  <div class="about-box">
+
+    <h3>Need Work Done?</h3>
+
+    <p>
+      Tell us what you're looking to repair, renovate, or improve.
+      We'll discuss your project and determine the best next step.
+    </p>
+
+    <a class="button" href="tel:2487627588">
+      Call TottBuilt LLC
+    </a>
+
+  </div>
+
+</section>
+
+
+<section class="cta">
+
+  <h2>Have a Project in Mind?</h2>
+
+  <p>
+    Call TottBuilt LLC today to discuss your project and request an estimate.
+  </p>
+
+  <a class="button" href="tel:2487627588">
+    Call (248) 762-7588
+  </a>
+
+</section>
+
+
+<section class="section contact" id="contact">
+
+  <div class="section-title">
+
+    <h2>Contact TottBuilt LLC</h2>
+
+    <p>
+      Ready to get started? Give us a call to discuss your project.
+    </p>
+
+  </div>
+
+
+  <div class="contact-info">
+
+    <p>
+      Phone:
+      <a href="tel:2487627588">
+        (248) 762-7588
+      </a>
+    </p>
+
+    <p>Serving Eastern North Carolina</p>
+
+  </div>
+
+</section>
+
+
+<footer>
+  <p>© 2026 TottBuilt LLC. All Rights Reserved.</p>
+</footer>
+
+
+<a class="mobile-call" href="tel:2487627588">
+  Call TottBuilt LLC • (248) 762-7588
+</a>
+
+
+</body>
+</html>
