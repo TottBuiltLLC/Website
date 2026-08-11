@@ -1,11 +1,16 @@
-TottBuilt LLC Website Update
+TottBuilt LLC Website v4
 
+Changes in this version:
+- Removed "Built for You" from the hero.
+- Kept the "One Contractor. A Wide Range of Work." services section.
+- Detached garage is now a before/after project instead of a featured project strip.
+- Basement before/after images updated to a closer matching angle.
+- Replaced the site logo with the newest crisper TottBuilt logo.
+- Existing phone, email, services, history, gallery, domain setup remain unchanged.
+
+Upload:
 1. Unzip this package.
-2. Go to GitHub > TottBuiltLLC > website > Code.
-3. Click Add file > Upload files.
-4. Upload ALL files from this folder.
-5. Commit directly to the main branch.
-6. Wait a minute or two and refresh https://tottbuiltllc.com
-
-This update includes the new house hero photo, higher-quality logo, RF & thermal chamber wording,
-garage project section, (910) 915-4087, and tottbuiltllc@outlook.com.
+2. GitHub > TottBuiltLLC > website > Code > Add file > Upload files.
+3. Upload ALL files from this folder.
+4. Commit to main.
+5. Refresh https://tottbuiltllc.com after a minute or two.

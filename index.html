@@ -64,7 +64,7 @@
     .heritage-card h3{color:#fff;font-size:1.85rem}.heritage-card p{color:#d9e1ee}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
     .stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);padding:18px;border-radius:10px}.stats strong{display:block;font-size:1.8rem}.stats span{font-size:.84rem;color:#cdd6e5}
 
-    .before-after{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:32px}.project-block{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+    .before-after{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-bottom:32px}.project-block{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow)}
     .pair{display:grid;grid-template-columns:1fr 1fr}.pair figure{margin:0;position:relative;min-height:320px;background:#ddd}
     .pair img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
     .label{position:absolute;z-index:2;left:12px;top:12px;padding:6px 9px;border-radius:5px;background:rgba(13,42,89,.94);color:#fff;font-size:.72rem;font-weight:900;text-transform:uppercase;letter-spacing:.07em}
@@ -131,7 +131,7 @@
       <div class="hero-content">
         <div class="hero-title">
           <span class="hero-line"></span>
-          <h1>Built Right.<br>Built to Last.<br><span class="accent">Built for You.</span></h1>
+          <h1>Built Right.<br>Built to Last.</h1>
         </div>
         <p>Quality craftsmanship and honest service for every project, big or small. Residential, industrial, agricultural and specialty construction experience.</p>
         <div class="actions">
@@ -190,19 +190,6 @@
           <p>Fences, landscaping, junk removal, exterior improvements and cleanup.</p>
         </article>
       </div>
-
-      <div class="featured-title">
-        <div class="eyebrow">Featured Project</div>
-        <h2>Detached Garage Build</h2>
-      </div>
-
-      <div class="garage-strip">
-        <figure class="garage-card"><img src="garage-progress.jpg" alt="Detached garage during siding installation"><figcaption>During Construction</figcaption></figure>
-        <figure class="garage-card"><img src="garage-finished.jpg" alt="Completed detached garage exterior"><figcaption>Completed Exterior</figcaption></figure>
-        <figure class="garage-card"><img src="garage-side.jpg" alt="Completed detached garage from side and front"><figcaption>Side View</figcaption></figure>
-        <figure class="garage-card"><img src="garage-rear.jpg" alt="Completed garage showing overhead door"><figcaption>Garage Door View</figcaption></figure>
-        <figure class="garage-card"><img src="garage-finished.jpg" alt="Finished detached garage"><figcaption>Finished Details</figcaption></figure>
-      </div>
     </div>
   </section>
 
@@ -246,6 +233,23 @@
       <div class="before-after">
         <article class="project-block">
           <div class="pair">
+            <figure>
+              <span class="label">Before</span>
+              <img src="garage-progress.jpg" alt="Detached garage during construction">
+            </figure>
+            <figure>
+              <span class="label after">After</span>
+              <img src="garage-finished.jpg" alt="Completed detached garage">
+            </figure>
+          </div>
+          <div class="caption">
+            <h3>Detached Garage Build</h3>
+            <p>Construction through exterior completion, including roofing, siding, windows, entry door, overhead garage door, trim and finish details.</p>
+          </div>
+        </article>
+
+        <article class="project-block">
+          <div class="pair">
             <figure><span class="label">Before</span><img src="IMG_4808.jpg" alt="Mudroom alcove before custom built-in"></figure>
             <figure><span class="label after">After</span><img src="IMG_4816.jpg" alt="Completed custom mudroom built-in"></figure>
           </div>
@@ -254,7 +258,7 @@
 
         <article class="project-block">
           <div class="pair">
-            <figure><span class="label">Before</span><img src="IMG_3046.jpg" alt="Unfinished basement before renovation"></figure>
+            <figure><span class="label">Before</span><img src="IMG_5109.jpg" alt="Basement renovation before wall and floor finishes"></figure>
             <figure><span class="label after">After</span><img src="IMG_5386.jpg" alt="Finished basement after renovation"></figure>
           </div>
           <div class="caption"><h3>Basement Renovation</h3><p>Framing, insulation, lighting, wall finishes and flooring turned an unfinished lower level into usable living space.</p></div>
